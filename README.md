@@ -48,7 +48,4 @@ The Entity Relationship Diagram (ERD) shows the tables and their relationships.
 - SQL Server Management Studio (SSMS)
 - GitHub
 
-## 6. Author
-
-Database project created as part of a university assignment.
 
